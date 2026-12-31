@@ -1,0 +1,16 @@
+.DS_Store
+*.app/
+*.dSYM/
+*.o
+*.zip
+*.log
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.key
+*.pem
+build/
+DerivedData/
+xcuserdata/
+__pycache__/
